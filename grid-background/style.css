@@ -1,0 +1,49 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: black;
+  overflow: hidden;
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+  color: white;
+}
+
+.background-grid {
+  position: absolute;
+  z-index: -1;
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  grid-template-rows: repeat(10, 1fr);
+  width: 100vw;
+  height: 100vh;
+  background-color: rgb(80, 255, 255);
+  gap: 4px;
+}
+
+.background-grid__square {
+  aspect-ratio: 1 / 1;
+  background-color: black;
+  transition: background-color ease-in-out 1s;
+}
+
+.background-grid__square:hover {
+  transition: none;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.title {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 1.5em;
+  text-align: center;
+}
+
+.active {
+  background-color: transparent;
+}
